@@ -3,230 +3,291 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Saru Khadka: Account Officer from Nepal. Bookkeeping, reconciliation, VAT and financial reporting." />
+    <meta name="description" content="Saru Khadka, Account Officer in Nepal. Financial records, reconciliation, reporting and accounting operations." />
     <title>Saru Khadka | Account Officer</title>
+    <meta name="theme-color" content="#0b1f3a" />
+    <!-- The site URL below is filled in with the live domain at build time (see build.js) -->
+    <link rel="canonical" href="%SITE_URL%/" />
+    <link rel="icon" href="img/profile.jpg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta property="og:title" content="Saru Khadka | Account Officer" />
+    <meta property="og:description" content="Detail-oriented Account Officer in Nepal: financial records, reconciliation, reporting and accounting operations." />
+    <meta property="og:image" content="%SITE_URL%/img/about.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
-    <nav class="nav">
-      <a href="#top" class="brand">Saru<span>.</span></a>
-      <button class="toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#lifestyle">Lifestyle</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-
-    <!-- Hero -->
-    <header class="hero" id="top">
-      <div class="container hero-grid">
-        <div class="hero-text">
-          <p class="eyebrow">Hello, I'm</p>
-          <h1>Saru Khadka</h1>
-          <h2>Account Officer</h2>
-          <p class="lead">
-            I keep the numbers accurate, organised and on time. From daily
-            bookkeeping to monthly reports, I help businesses understand their
-            finances and make confident decisions.
-          </p>
-          <div class="hero-actions">
-            <a href="#contact" class="btn btn-primary">Contact Me</a>
-            <a href="#experience" class="btn btn-outline">My Experience</a>
-          </div>
-          <ul class="hero-facts">
-            <li><strong>📍</strong> Nepal</li>
-            <li><strong>🎓</strong> Pursuing a Master's degree</li>
-          </ul>
-        </div>
-        <div class="hero-img">
-          <img src="img/profile.jpg" alt="Saru Khadka" />
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="side-profile">
+        <img src="img/profile.jpg" alt="Saru Khadka" class="avatar" />
+        <div>
+          <p class="side-name">Saru Khadka</p>
+          <p class="side-role">Account Officer</p>
         </div>
       </div>
+
+      <nav class="side-nav" aria-label="Sections">
+        <a href="#overview" class="active">
+          <svg viewBox="0 0 24 24"><path d="M3 3h8v8H3zM13 3h8v5h-8zM13 10h8v11h-8zM3 13h8v8H3z"/></svg>Overview
+        </a>
+        <a href="#responsibilities">
+          <svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>Responsibilities
+        </a>
+        <a href="#skills">
+          <svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Skills
+        </a>
+        <a href="#workflow">
+          <svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg>Workflow
+        </a>
+        <a href="#experience">
+          <svg viewBox="0 0 24 24"><path d="M3 7h18v13H3zM8 7V4h8v3"/></svg>Experience
+        </a>
+        <a href="#beyond">
+          <svg viewBox="0 0 24 24"><path d="M12 3v2M5.6 5.6 7 7M3 12h2M19 12h2M17 7l1.4-1.4M7 16a5 5 0 1 1 10 0M3 20h18"/></svg>Beyond Work
+        </a>
+        <a href="#contact">
+          <svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Contact
+        </a>
+      </nav>
+
+      <div class="side-status">
+        <span class="dot"></span> Open to opportunities
+      </div>
+    </aside>
+
+    <!-- Mobile top bar -->
+    <header class="topbar-mobile">
+      <span class="brand">Saru Khadka</span>
+      <button class="toggle" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
+        <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </header>
 
-    <!-- About -->
-    <section class="section" id="about">
-      <div class="container">
-        <h3 class="section-title">About Me</h3>
-        <div class="about-grid">
-          <img src="img/about.jpg" alt="Saru Khadka" class="about-img" />
-          <div class="about-text">
-          <p>
-            I'm an Account Officer who enjoys bringing order and clarity to
-            financial records. My work covers day-to-day bookkeeping, recording
-            transactions, bank reconciliation, preparing VAT and TDS records,
-            and putting together reports that managers can rely on.
+    <main class="main">
+      <!-- Header -->
+      <div class="page-head">
+        <div>
+          <p class="crumb">Portfolio / Dashboard</p>
+          <h1>Overview</h1>
+        </div>
+        <a href="mailto:khadkasaru61@gmail.com" class="btn btn-primary">Get in touch</a>
+      </div>
+
+      <!-- Overview -->
+      <section id="overview" class="grid-hero">
+        <div class="panel intro">
+          <p class="eyebrow">Account Officer · Nepal</p>
+          <h2>Accurate records. Clear reports. Sound decisions.</h2>
+          <p class="lead">
+            I am a dedicated and detail-oriented Account Officer committed to
+            maintaining financial accuracy, transparency, and efficiency. I
+            specialise in managing financial records, overseeing daily accounting
+            operations, reconciling accounts, preparing financial reports, and
+            ensuring timely documentation.
           </p>
           <p>
-            I'm currently pursuing my Master's degree, which keeps me learning
-            and sharpens how I think about accounting and business. I'm careful,
-            organised and dependable, and I take pride in work that is accurate
-            down to the last rupee.
+            With a strong sense of responsibility, organisation, and integrity, I
+            strive to support sound financial management, streamline accounting
+            processes, and contribute to informed business decisions and
+            sustainable organisational growth.
           </p>
+          <div class="actions">
+            <a href="#experience" class="btn btn-primary">View experience</a>
+            <a href="#contact" class="btn btn-ghost">Contact me</a>
           </div>
         </div>
-        <div class="stats">
-          <div class="stat"><span>Bookkeeping</span>Daily entries &amp; ledgers</div>
-          <div class="stat"><span>Reconciliation</span>Bank &amp; account matching</div>
-          <div class="stat"><span>Tax</span>VAT &amp; TDS records</div>
-          <div class="stat"><span>Reporting</span>Monthly financial reports</div>
+        <div class="panel photo">
+          <img src="img/about.jpg" alt="Saru Khadka" />
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Skills -->
-    <section class="section alt" id="skills">
-      <div class="container">
-        <h3 class="section-title">Skills &amp; Tools</h3>
-        <div class="skills-grid">
-          <div class="card">
-            <h4>📒 Accounting</h4>
-            <ul class="tags">
-              <li>Bookkeeping</li><li>Journal &amp; Ledger</li><li>Bank Reconciliation</li>
-              <li>Accounts Payable</li><li>Accounts Receivable</li><li>Petty Cash</li>
-            </ul>
-          </div>
-          <div class="card">
-            <h4>💻 Tools &amp; Software</h4>
-            <ul class="tags">
-              <li>Tally</li><li>Microsoft Excel</li><li>QuickBooks</li>
-              <li>Accounting Software</li><li>MS Word</li><li>Google Sheets</li>
-            </ul>
-          </div>
-          <div class="card">
-            <h4>📊 Tax &amp; Reporting</h4>
-            <ul class="tags">
-              <li>VAT</li><li>TDS</li><li>Financial Statements</li>
-              <li>Budgeting</li><li>Payroll</li><li>Audit Support</li>
-            </ul>
-          </div>
+      <!-- KPI tiles: core values -->
+      <section class="kpis" aria-label="Core values">
+        <div class="kpi">
+          <span class="kpi-icon teal"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></span>
+          <div><p class="kpi-label">Accuracy</p><p class="kpi-value">Error-free books</p></div>
         </div>
-      </div>
-    </section>
+        <div class="kpi">
+          <span class="kpi-icon blue"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+          <div><p class="kpi-label">Transparency</p><p class="kpi-value">Clear audit trail</p></div>
+        </div>
+        <div class="kpi">
+          <span class="kpi-icon amber"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+          <div><p class="kpi-label">Efficiency</p><p class="kpi-value">Streamlined processes</p></div>
+        </div>
+        <div class="kpi">
+          <span class="kpi-icon violet"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="m8.5 12.5-1.5 9 5-3 5 3-1.5-9"/></svg></span>
+          <div><p class="kpi-label">Integrity</p><p class="kpi-value">Responsible &amp; reliable</p></div>
+        </div>
+      </section>
 
-    <!-- Experience -->
-    <section class="section" id="experience">
-      <div class="container">
-        <h3 class="section-title">Experience &amp; Education</h3>
-        <div class="timeline">
-          <div class="tl-item">
-            <span class="tl-date">Present</span>
-            <h4>Account Officer</h4>
-            <p class="tl-org">Company Name · Nepal</p>
-            <ul>
-              <li>Record daily transactions and maintain accurate ledgers.</li>
-              <li>Reconcile bank statements and follow up on differences.</li>
-              <li>Prepare VAT and TDS records and support tax filing.</li>
-              <li>Produce monthly reports and support internal and external audits.</li>
-            </ul>
+      <!-- Responsibilities + Skills -->
+      <section class="grid-2">
+        <div class="panel" id="responsibilities">
+          <div class="panel-head">
+            <h3>Core Responsibilities</h3>
+            <span class="chip">Daily operations</span>
           </div>
-          <div class="tl-item">
-            <span class="tl-date">Ongoing</span>
-            <h4>Master's Degree</h4>
-            <p class="tl-org">College Name · Nepal</p>
-            <ul>
-              <li>Advanced study in accounting, finance and management.</li>
-            </ul>
+          <ul class="task-list">
+            <li>
+              <span class="check"></span>
+              <div><p class="task">Financial record management</p><p class="sub">Journals, ledgers and supporting documents kept complete and current</p></div>
+              <span class="tag tag-green">Ongoing</span>
+            </li>
+            <li>
+              <span class="check"></span>
+              <div><p class="task">Daily accounting operations</p><p class="sub">Receipts, payments, sales and purchase entries</p></div>
+              <span class="tag tag-green">Daily</span>
+            </li>
+            <li>
+              <span class="check"></span>
+              <div><p class="task">Account reconciliation</p><p class="sub">Bank, cash and party balances matched and differences resolved</p></div>
+              <span class="tag tag-blue">Monthly</span>
+            </li>
+            <li>
+              <span class="check"></span>
+              <div><p class="task">Financial reporting</p><p class="sub">Clear summaries of income, expenses and balances for management</p></div>
+              <span class="tag tag-blue">Monthly</span>
+            </li>
+            <li>
+              <span class="check"></span>
+              <div><p class="task">Tax &amp; compliance records</p><p class="sub">VAT and TDS records organised and ready for timely filing</p></div>
+              <span class="tag tag-amber">Periodic</span>
+            </li>
+            <li>
+              <span class="check"></span>
+              <div><p class="task">Documentation &amp; audit support</p><p class="sub">Vouchers and schedules prepared on time for review</p></div>
+              <span class="tag tag-amber">As required</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="panel" id="skills">
+          <div class="panel-head">
+            <h3>Competencies</h3>
+            <span class="chip">Self-assessed</span>
+          </div>
+          <ul class="bars">
+            <li><div class="bar-top"><span>Bookkeeping &amp; ledgers</span><span>95%</span></div><div class="bar"><i style="--w: 95%"></i></div></li>
+            <li><div class="bar-top"><span>Bank &amp; account reconciliation</span><span>90%</span></div><div class="bar"><i style="--w: 90%"></i></div></li>
+            <li><div class="bar-top"><span>Financial reporting</span><span>85%</span></div><div class="bar"><i style="--w: 85%"></i></div></li>
+            <li><div class="bar-top"><span>VAT &amp; TDS compliance</span><span>85%</span></div><div class="bar"><i style="--w: 85%"></i></div></li>
+            <li><div class="bar-top"><span>Microsoft Excel</span><span>90%</span></div><div class="bar"><i style="--w: 90%"></i></div></li>
+          </ul>
+          <p class="mini-title">Tools &amp; software</p>
+          <ul class="pills">
+            <li>Tally</li><li>Microsoft Excel</li><li>QuickBooks</li><li>Google Sheets</li><li>MS Word</li>
+          </ul>
+          <p class="mini-title">Areas</p>
+          <ul class="pills">
+            <li>Accounts Payable</li><li>Accounts Receivable</li><li>Petty Cash</li><li>Payroll</li><li>Budgeting</li><li>Financial Statements</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Workflow -->
+      <section class="panel" id="workflow">
+        <div class="panel-head">
+          <h3>How I Work: The Accounting Cycle</h3>
+          <span class="chip">Process</span>
+        </div>
+        <ol class="steps">
+          <li><span class="step-n">1</span><h4>Record</h4><p>Capture every transaction with proper vouchers and documentation.</p></li>
+          <li><span class="step-n">2</span><h4>Verify</h4><p>Check entries against source documents for accuracy.</p></li>
+          <li><span class="step-n">3</span><h4>Reconcile</h4><p>Match bank and account balances and resolve differences.</p></li>
+          <li><span class="step-n">4</span><h4>Report</h4><p>Prepare clear financial reports for management.</p></li>
+          <li><span class="step-n">5</span><h4>Improve</h4><p>Streamline processes so the next cycle is faster.</p></li>
+        </ol>
+      </section>
+
+      <!-- Experience + Beyond -->
+      <section class="grid-2">
+        <div class="panel" id="experience">
+          <div class="panel-head">
+            <h3>Experience &amp; Education</h3>
+          </div>
+          <div class="timeline">
+            <div class="tl-item">
+              <span class="tl-date">Present</span>
+              <h4>Account Officer</h4>
+              <p class="tl-org">Company Name · Nepal</p>
+              <ul>
+                <li>Manage financial records and oversee daily accounting operations.</li>
+                <li>Reconcile bank statements and accounts, following up on differences.</li>
+                <li>Prepare VAT and TDS records and support timely tax filing.</li>
+                <li>Produce monthly financial reports and support audits.</li>
+              </ul>
+            </div>
+            <div class="tl-item">
+              <span class="tl-date">Ongoing</span>
+              <h4>Master's Degree</h4>
+              <p class="tl-org">College Name · Nepal</p>
+              <ul>
+                <li>Advanced study in accounting, finance and management.</li>
+              </ul>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Work -->
-    <section class="section alt" id="work">
-      <div class="container">
-        <h3 class="section-title">What I Do</h3>
-        <div class="projects-grid">
-          <article class="card project">
-            <span class="badge">Bookkeeping</span>
-            <h4>Accurate Day-to-Day Records</h4>
-            <p>Recording sales, purchases, receipts and payments so the books are always complete and up to date.</p>
-            <p class="stack">Tally · Excel · Ledgers</p>
-          </article>
-          <article class="card project">
-            <span class="badge">Reconciliation</span>
-            <h4>Bank &amp; Account Reconciliation</h4>
-            <p>Matching bank statements with company records every month and resolving any differences quickly.</p>
-            <p class="stack">Bank Statements · Excel</p>
-          </article>
-          <article class="card project">
-            <span class="badge">Tax</span>
-            <h4>VAT &amp; TDS Compliance</h4>
-            <p>Keeping VAT and TDS records organised and ready for filing on time, in line with Nepal's tax rules.</p>
-            <p class="stack">VAT · TDS · IRD</p>
-          </article>
-          <article class="card project">
-            <span class="badge">Reporting</span>
-            <h4>Monthly Financial Reports</h4>
-            <p>Preparing clear summaries of income, expenses and balances to help management plan and decide.</p>
-            <p class="stack">Excel · Financial Statements</p>
-          </article>
+        <div class="panel beyond" id="beyond">
+          <img src="img/lifestyle.jpg" alt="Saru watching the sunrise above a sea of clouds" />
+          <div class="beyond-text">
+            <p class="eyebrow light">Beyond work</p>
+            <h3>Balance keeps the books, and me, in order.</h3>
+            <p>Outside the office I enjoy travelling, hiking to sunrise viewpoints, photography and learning something new every day.</p>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Lifestyle -->
-    <section class="section" id="lifestyle">
-      <div class="container">
-        <h3 class="section-title">Life Beyond Numbers</h3>
-        <p class="section-intro">The things that bring me joy and keep life balanced.</p>
-        <div class="gallery">
-          <figure>
-            <img src="img/lifestyle-cafe.jpg" alt="Saru enjoying a quiet moment at a cafe" />
-            <figcaption>Enjoying the moment ☕</figcaption>
-          </figure>
-          <figure>
-            <img src="img/lifestyle-garden.jpg" alt="Saru holding a sunflower in a garden" />
-            <figcaption>Little joys 🌻</figcaption>
-          </figure>
+      <!-- Contact -->
+      <section class="panel contact" id="contact">
+        <div>
+          <h3>Let's work together</h3>
+          <p>Looking for a reliable Account Officer, or have a question? I'd be glad to hear from you.</p>
         </div>
-        <div class="life-grid">
-          <div class="life-card"><span>📷</span><h4>Photography</h4><p>Taking pictures of people, places and little everyday details.</p></div>
-          <div class="life-card"><span>✨</span><h4>Enjoying the Moment</h4><p>Slowing down and making the most of time with the people I love.</p></div>
-          <div class="life-card"><span>✈️</span><h4>Travelling</h4><p>Exploring new places in Nepal and beyond, one trip at a time.</p></div>
-          <div class="life-card"><span>📚</span><h4>Learning</h4><p>Growing through my Master's studies and new ideas every day.</p></div>
-        </div>
-        <blockquote class="quote">
-          "Collect moments, not things."
-        </blockquote>
-      </div>
-    </section>
+        <a href="mailto:khadkasaru61@gmail.com" class="btn btn-light">khadkasaru61@gmail.com</a>
+      </section>
 
-    <!-- Contact -->
-    <footer class="section contact" id="contact">
-      <div class="container">
-        <h3 class="section-title">Get in Touch</h3>
-        <p class="section-intro">Looking for a reliable Account Officer, or have a question? I'd love to hear from you.</p>
-        <div class="contact-links">
-          <a href="mailto:khadkasaru61@gmail.com" class="btn btn-primary">✉️ khadkasaru61@gmail.com</a>
-        </div>
-        <p class="copy">&copy; <span id="year">2026</span> Saru Khadka</p>
-      </div>
-    </footer>
+      <footer class="foot">&copy; <span id="year">2026</span> Saru Khadka · Account Officer</footer>
+    </main>
 
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Mobile menu
       const toggle = document.querySelector(".toggle");
-      const links = document.querySelector(".nav-links");
-      toggle.addEventListener("click", () => {
-        const open = links.classList.toggle("open");
+      const sidebar = document.getElementById("sidebar");
+      const setOpen = (open) => {
+        sidebar.classList.toggle("open", open);
+        document.body.classList.toggle("menu-open", open);
         toggle.setAttribute("aria-expanded", open);
-        toggle.innerHTML = open ? "&#10005;" : "&#9776;";
-      });
-      links.addEventListener("click", (e) => {
-        if (e.target.tagName === "A") {
-          links.classList.remove("open");
-          toggle.setAttribute("aria-expanded", false);
-          toggle.innerHTML = "&#9776;";
-        }
-      });
+      };
+      toggle.addEventListener("click", () => setOpen(!sidebar.classList.contains("open")));
+      sidebar.addEventListener("click", (e) => { if (e.target.closest("a")) setOpen(false); });
+
+      // Highlight the active section in the sidebar
+      const links = [...document.querySelectorAll(".side-nav a")];
+      const sections = links.map((a) => document.querySelector(a.getAttribute("href")));
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          if (en.isIntersecting) {
+            links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + en.target.id));
+          }
+        });
+      }, { rootMargin: "-40% 0px -55% 0px" });
+      sections.forEach((s) => s && io.observe(s));
+
+      // Animate competency bars when visible
+      const bars = document.querySelector(".bars");
+      new IntersectionObserver((entries, obs) => {
+        if (entries[0].isIntersecting) { bars.classList.add("in"); obs.disconnect(); }
+      }, { threshold: 0.3 }).observe(bars);
     </script>
   </body>
 </html>
