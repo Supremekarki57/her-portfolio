@@ -3,8 +3,8 @@
 // Netlify sets the URL environment variable to the site's primary domain.
 // It is https://sarukhadka.netlify.app today. When a custom domain is added
 // and set as primary in Netlify, URL becomes that domain on the next deploy,
-// and everything below (canonical link, social previews, sitemap, robots.txt,
-// redirect from the old netlify.app address) follows automatically.
+// and everything below (canonical link, social previews, sitemap, robots.txt)
+// follows automatically.
 //
 // Run locally: node build.js            (uses http://localhost:8080)
 //              URL=https://example.com node build.js
@@ -14,7 +14,6 @@ const path = require("path");
 
 const root = __dirname;
 const out = path.join(root, "dist");
-const NETLIFY_HOST = "https://sarukhadka.netlify.app";
 const siteUrl = (process.env.URL || "http://localhost:8080").replace(/\/+$/, "");
 
 fs.rmSync(out, { recursive: true, force: true });
@@ -40,11 +39,8 @@ fs.writeFileSync(
 );
 fs.writeFileSync(path.join(out, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}/sitemap.xml\n`);
 
-// Once a custom domain is primary, send visitors on the old netlify.app address to it
-let redirects = "";
-if (siteUrl !== NETLIFY_HOST && !siteUrl.includes("localhost")) {
-  redirects += `${NETLIFY_HOST}/* ${siteUrl}/:splat 301!\n`;
-}
-fs.writeFileSync(path.join(out, "_redirects"), redirects);
+// No netlify.app -> custom domain redirect here on purpose: Netlify does that
+// itself once the custom domain's DNS and HTTPS are verified, and a manual rule
+// would break the site while the domain is not live yet.
 
 console.log(`Built dist/ for ${siteUrl}`);
