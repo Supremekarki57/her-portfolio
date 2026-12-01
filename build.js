@@ -1,20 +1,20 @@
-// Netlify build: copies the site into dist/ and fills in the live domain.
+// Netlify build: copies the site into dist/ and fills in the site's domain.
 //
-// Netlify sets the URL environment variable to the site's primary domain.
-// It is https://sarukhadka.netlify.app today. When a custom domain is added
-// and set as primary in Netlify, URL becomes that domain on the next deploy,
-// and everything below (canonical link, social previews, sitemap, robots.txt)
-// follows automatically.
+// The site lives at https://khadkasaru.com.np. That address is used for the
+// canonical link, social previews, sitemap.xml and robots.txt, so search
+// engines and shared links always point at the custom domain, even on deploys
+// made before it is set as the primary domain in Netlify.
 //
-// Run locally: node build.js            (uses http://localhost:8080)
-//              URL=https://example.com node build.js
+// Run locally: node build.js
+//              SITE_URL=http://localhost:8080 node build.js   (to preview links locally)
 
 const fs = require("fs");
 const path = require("path");
 
 const root = __dirname;
 const out = path.join(root, "dist");
-const siteUrl = (process.env.URL || "http://localhost:8080").replace(/\/+$/, "");
+const SITE_DOMAIN = "https://khadkasaru.com.np";
+const siteUrl = (process.env.SITE_URL || SITE_DOMAIN).replace(/\/+$/, "");
 
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out);
